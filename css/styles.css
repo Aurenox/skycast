@@ -2,11 +2,11 @@
   color-scheme: light dark;
   --color-bg: #f2f6fa;
   --color-text: #20364c;
-  --color-muted: #536b80;
+  --color-muted: #4d6479;
   --color-accent: #315d83;
   --color-surface: #ffffff;
   --color-border: #d4dfe9;
-  --color-input-border: #73899f;
+  --color-input-border: #657c93;
   --color-tile: #f2f6fa;
   --color-button: #244e72;
   --color-button-hover: #163b5c;
@@ -270,7 +270,7 @@ input[aria-invalid="true"] { border-color: var(--color-error); }
     --color-accent: #a5c9e9;
     --color-surface: #1a2838;
     --color-border: #35495e;
-    --color-input-border: #71869c;
+    --color-input-border: #8399af;
     --color-tile: #203144;
     --color-button: #35658b;
     --color-button-hover: #42749b;
