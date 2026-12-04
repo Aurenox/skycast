@@ -6,7 +6,7 @@ A responsive, single-page weather dashboard built with vanilla HTML, CSS, and Ja
 
 ## Run locally
 
-1. Open the `weather-app` folder in your editor.
+1. Open the `skycast` folder in your editor.
 2. Create an [OpenWeatherMap account](https://home.openweathermap.org/users/sign_up) and get a key from [your API keys page](https://home.openweathermap.org/api_keys). Use a key with access to the Current Weather API; newly created keys may need time to activate.
 3. Open `js/config.js` and replace the placeholder with your own key:
 
@@ -16,10 +16,10 @@ A responsive, single-page weather dashboard built with vanilla HTML, CSS, and Ja
 
    **Add the key locally.** `js/config.js` is intentionally ignored by Git. The supplied project folder includes a placeholder file; if you clone the repository, create `js/config.js` yourself with the line above. Never force-add your real key to Git.
 
-4. Start a static web server from inside `weather-app`:
+4. Start a static web server from inside `skycast`:
 
    ```powershell
-   cd weather-app
+   cd skycast
    python -m http.server 8000 --bind 127.0.0.1
    ```
 
@@ -32,7 +32,7 @@ Use an HTTP server instead of double-clicking `index.html`: browsers restrict ES
 ## Files
 
 ```text
-weather-app/
+skycast/
 ├── index.html
 ├── css/styles.css
 ├── js/
