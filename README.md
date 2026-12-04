@@ -2,7 +2,7 @@
 
 A responsive weather dashboard built with vanilla HTML, CSS, and JavaScript. Search a city for its current conditions, temperature, humidity, and wind speed.
 
-**Live demo:** _[Add your Vercel URL here.](https://skycast-henna-tau.vercel.app/)_
+**Live demo:** _[Click Here](https://skycast-henna-tau.vercel.app/)_
 
 ## Features
 
